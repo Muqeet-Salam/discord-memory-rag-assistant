@@ -1,0 +1,6 @@
+.env
+/data
+/discord_db
+/chroma_db
+/package
+/venv
